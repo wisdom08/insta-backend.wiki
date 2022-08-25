@@ -1,6 +1,3 @@
-
-###### tags: `Troubleshooting`
-
 # 발생한 문제
 ```
 https://insta-backend5.herokuapp.com/api/articles?hashtags=고양이
