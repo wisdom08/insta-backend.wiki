@@ -1,1 +1,1 @@
-Welcome to the insta-backend wiki!
+트러블 슈팅 정리용 위키입니다.
