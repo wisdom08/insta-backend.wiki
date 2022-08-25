@@ -20,5 +20,5 @@ build.gradle에서 스웨거 관련 적용 추가하지 않음.
   implementation 'io.springfox:springfox-swagger-ui:3.0.0'
   추가
 
--![image](https://user-images.githubusercontent.com/108056051/186625689-f3ed67a8-c86f-46a3-a3ee-d55431e20220.png)
+-  ![image](https://user-images.githubusercontent.com/108056051/186625689-f3ed67a8-c86f-46a3-a3ee-d55431e20220.png)
 스웨거 2.0버젼 관련된 주소 허용
