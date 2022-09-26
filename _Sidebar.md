@@ -1,13 +1,13 @@
 <h2><a href="https://github.com/wisdom08/insta-backend/wiki">insta-backend</a>
 
-<h1>convention</h1>
+<h1>Convention</h1>
 <ul>
 <li><a href="https://github.com/wisdom08/insta-backend/wiki/code-convention">code-convention</a></li>
 <li><a href="https://github.com/wisdom08/insta-backend/wiki/commit-convention">commit-convention</a></li>
 </ul>
 
 
-<h1> 트러블슈팅</h1>
+<h1>TroubleShooting</h1>
 <details>
 <summary>접기/펼치기 버튼</summary>
 <div markdown="1">
