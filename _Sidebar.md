@@ -4,6 +4,8 @@
 <ul>
 <li><a href="https://github.com/wisdom08/insta-backend/wiki/code-convention">code-convention</a></li>
 <li><a href="https://github.com/wisdom08/insta-backend/wiki/commit-convention">commit-convention</a></li>
+<li><a href="https://github.com/wisdom08/insta-backend/wiki/git-branch-strategy">git-branch-strategy</a></li>
+<li><a href="https://github.com/wisdom08/insta-backend/wiki/issue-pr-templates">issue-pr-templates</a></li>
 </ul>
 
 
