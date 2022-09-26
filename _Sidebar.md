@@ -1,6 +1,6 @@
 <h2><a href="https://github.com/wisdom08/insta-backend/wiki">insta-backend</a>
 
-<h1>컨벤션</h1>
+<h1>convention</h1>
 <ul>
 <li><a href="https://github.com/wisdom08/insta-backend/wiki/code-convention">code-convention</a></li>
 <li><a href="https://github.com/wisdom08/insta-backend/wiki/commit-convention">commit-convention</a></li>
