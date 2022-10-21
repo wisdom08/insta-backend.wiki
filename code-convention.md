@@ -18,22 +18,18 @@
 - boolean 메서드의 경우에 문법적으로 맞지 않은데 많이 사용하는 is+동사원형의 형태는 쓰지 않는다
 
 ## Structure 
-- 디렉토리 구조는 도메인을 기준으로 작성한다. 
+- 디렉토리 구조는 레이어 기준으로 작성한다. 
 	- domain: 도메인 담당
-		- api
-		- domain
-		- dto
-		- exception
 	- global: 프로젝트 전체 담당
-		- common
 		- config
 		- error
-		- util
-	- infra: 외부 인프라스트럭처 담당
-		- common
-		- config
-		- error
-		- util
+		- response
+	- security
+	- controller
+	- service
+	- repository
+	- dto
+
 - 하나의 메서드는 한 가지 일만 해야한다.
 - 하나의 클래스는 같은 목적을 둔 코드들의 집합이어야 한다. 
 - 메서드와 클래스는 가능한 한 작게 만든다. 
